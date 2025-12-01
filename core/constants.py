@@ -1,0 +1,2 @@
+MAIN = 'core'
+CELERY = 'CELERY'
